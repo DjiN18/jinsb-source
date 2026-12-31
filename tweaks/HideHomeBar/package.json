@@ -1,0 +1,11 @@
+{
+  "id": "com.mineplayer16.hidehomebar",
+  "name": "Hide Home Bar",
+  "version": "1.0.0",
+  "author": "MinePlayer16 (ported)",
+  "section": "SpringBoard",
+  "description": "Hides the home indicator pill.",
+  "prefs": [
+    { "key": "enabled", "kind": "switch", "title": "Hide home bar", "default": true }
+  ]
+}
