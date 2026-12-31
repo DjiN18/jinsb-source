@@ -1,0 +1,16 @@
+{
+ "name": "Ported Tweaks",
+ "description": "Cyanide tweaks ported to jinsb",
+ "packages": [
+  {
+   "id": "com.mineplayer16.hidehomebar",
+   "name": "Hide Home Bar",
+   "version": "1.0.0",
+   "author": "MinePlayer16 (ported)",
+   "description": "Hides the home indicator pill.",
+   "section": "SpringBoard",
+   "file": "packages/com.mineplayer16.hidehomebar-1.0.0.json",
+   "sha256": "904bde0b4e1efacb317ab6d33a80012cc0fc1b60bb719169c684914162ca7d28"
+  }
+ ]
+}
