@@ -1,0 +1,17 @@
+{
+ "id": "com.mineplayer16.hidehomebar",
+ "name": "Hide Home Bar",
+ "version": "1.0.0",
+ "author": "MinePlayer16 (ported)",
+ "description": "Hides the home indicator pill.",
+ "section": "SpringBoard",
+ "prefs": [
+  {
+   "key": "enabled",
+   "kind": "switch",
+   "title": "Hide home bar",
+   "default": true
+  }
+ ],
+ "script": "// HideHomeBar, ported from MinePlayer16's Cyanide tweak.\n// Original used dirtyZero file-page zeroing; jinsb has no such\n// primitive, so this hides the pill view directly instead.\n\nfunction apply() {\n    var on = pref(\"enabled\", true);\n    var pills = views(\"MTLumaDodgePillView\");\n    for (var i = 0; i < pills.length; i++) {\n        pills[i].setAlpha_(on ? 0 : 1);\n        pills[i].setHidden_(on);\n    }\n}\n\nevery(500, apply);\nonPrefs(apply);\nonSwitch(apply);\n"
+}
